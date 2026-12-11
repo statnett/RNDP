@@ -37,7 +37,7 @@ Your project participants must have either a Statnett user account or an Entra I
 - More cost-effective storage options, with cold storage available on request.
 - Personal and shared storage areas for all project participants.
 - Backups of all user and project data by default.
-- A choice of notebook environments with 1–6 CPUs and 4–24 GB of memory. Additional configurations can be offered on request.
+- A choice of Jupyter Notebook environments with 1–6 CPUs and 4–24 GB of memory. Additional configurations can be offered on request.
 - Support for launching and managing your own pods, with the freedom to define them in Kubernetes.
 - GPU access, with several options available. Contact us if you have specific requirements.
 - PostgreSQL, ClickHouse and GraphDB are available now.Other databases can be made available on request.
